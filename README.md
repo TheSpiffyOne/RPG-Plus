@@ -1,5 +1,7 @@
 ![RPG Plus](https://cdn.modrinth.com/data/cached_images/e4de08285bb9afd74035aa35de2b69c31f7ba694.png)
 
+[![offer](https://cdn.modrinth.com/data/cached_images/d7282c73f09556e4e993e0ed80d06712a0bceae9.png)](https://affiliate.godlike.host/spiffy)
+
 [![Github](https://shieldcn.dev/github/TheSpiffyOne/RPG-Plus/release.svg?size=default&logo=lu%3AGithub)](https://github.com/TheSpiffyOne/RPG-Plus/releases)
 [![Discord](https://shieldcn.dev/discord/1254903815526813766.svg?variant=branded&size=default&logo=discord&brand=discord)](https://discord.gg/dh7jVus9ZX)
 [![Donation](https://shieldcn.dev/badge/donate%20<3.svg?size=default&theme=emerald&logo=ri%3APiMoneyWavy&labelTextColor=ffffff)](https://app.lava.top/spiffy?tabId=donate)
